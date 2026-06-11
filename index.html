@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruvas Floral Affection - Luxury Flowers</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Ruvas <span>Floral Affection</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" onclick="scrollToHome(event)">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+            </ul>
+            <a href="shop.html" class="shop-btn">SHOP NOW</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="hero-label">PREMIUM FLORAL BOUTIQUE</p>
+            <h1 class="hero-title">Where Every <span class="highlight">Bloom</span> Tells<br>a Story</h1>
+            <p class="hero-description">Handcrafted bouquets made with passion and precision. From romantic roses to personalised arrangements — we create moments that last forever.</p>
+            
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="window.location.href='shop.html'">ORDER NOW</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('arrangements').scrollIntoView({behavior: 'smooth'})">VIEW COLLECTION</button>
+            </div>
+
+            <div class="hero-features">
+                <div class="feature-item">
+                    <div class="feature-number">100%</div>
+                    <div class="feature-label">FRESH</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">24/7</div>
+                    <div class="feature-label">ORDERS</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">Same Day</div>
+                    <div class="feature-label">DELIVERY</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="flower-3d">
+                <div class="flower">
+                    <div class="petal petal-1"></div>
+                    <div class="petal petal-2"></div>
+                    <div class="petal petal-3"></div>
+                    <div class="petal petal-4"></div>
+                    <div class="petal petal-5"></div>
+                    <div class="petal petal-6"></div>
+                    <div class="petal petal-7"></div>
+                    <div class="petal petal-8"></div>
+                    <div class="center"></div>
+                </div>
+                <div class="sparkle sparkle-1"></div>
+                <div class="sparkle sparkle-2"></div>
+                <div class="sparkle sparkle-3"></div>
+                <div class="sparkle sparkle-4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Arrangements -->
+    <section id="arrangements" class="arrangements">
+        <h2 class="section-title">Signature <span class="highlight">Arrangements</span></h2>
+        <div class="arrangements-grid">
+            <div class="arrangement-card">
+                <div class="arrangement-image arrangement-1"></div>
+                <div class="arrangement-info">
+                    <h3>Personalised Rose Bouquet</h3>
+                    <p>Crafted with love & your initial</p>
+                </div>
+            </div>
+            <div class="arrangement-card">
+                <div class="arrangement-image arrangement-2"></div>
+                <div class="arrangement-info">
+                    <h3>Luxury Rose Bouquet</h3>
+                    <p>50 premium red roses in black wrap</p>
+                </div>
+            </div>
+            <div class="arrangement-card">
+                <div class="arrangement-image arrangement-3"></div>
+                <div class="arrangement-info">
+                    <h3>Rose & Chocolate Heart Box</h3>
+                    <p>Roses + Ferrero Rocher gift set</p>
+                </div>
+            </div>
+            <div class="arrangement-card">
+                <div class="arrangement-image arrangement-4"></div>
+                <div class="arrangement-info">
+                    <h3>Money Bouquet</h3>
+                    <p>The bouquet that gives back</p>
+                </div>
+            </div>
+        </div>
+        <button class="btn btn-primary" style="margin-top: 3rem;">VIEW ALL & ORDER</button>
+    </section>
+
+    <!-- Brand Promise -->
+    <section class="promise">
+        <button class="btn btn-primary" style="margin-bottom: 3rem;">VIEW ALL & ORDER</button>
+        
+        <h2 class="promise-title">THE RUVAS PROMISE</h2>
+        <h1 class="promise-heading">Crafted with <span class="highlight">Love</span> & Precision</h1>
+
+        <div class="promise-grid">
+            <div class="promise-card">
+                <div class="promise-icon">✨</div>
+                <h3>Premium Quality</h3>
+                <p>Every stem hand-selected for freshness and beauty. Only the finest flowers make it into our arrangements.</p>
+            </div>
+            <div class="promise-card">
+                <div class="promise-icon">❤️</div>
+                <h3>Personalised Touch</h3>
+                <p>From initials spelled in petals to custom colour themes — we make it uniquely yours.</p>
+            </div>
+            <div class="promise-card">
+                <div class="promise-icon">💎</div>
+                <h3>Easy WhatsApp Order</h3>
+                <p>No complex checkout. Just tap, choose your arrangement, and confirm via WhatsApp in seconds.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Ruvas Floral Affection. All rights reserved.</p>
+            <p>Contact: <a href="https://wa.me/263778957720">+263 77 895 7720</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
